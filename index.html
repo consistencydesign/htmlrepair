@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | HTML Accessibility Repair</title>
+  </head>
+  <body>
+    <!-- Complete Valid HTML Document -->
+    <header>
+      <h1>Homepage - HTML Accessibility Repair</h1>
+
+      <nav aria-label="Main navigation">
+        <a href="services.html">Explore our services</a>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">About Us</h2>
+
+        <img
+          src="team.jpg"
+          alt="Our team members working together"
+          width="300"
+        />
+
+        <p> Learn more about our team and the work we do. </p>
+
+        <form>
+          <div>
+            <label for="name">Name</label>
+
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+            /> </div
+          ><br />
+
+          <button type="submit"> Submit your name </button> </form
+        ><br />
+
+        <button type="button">Login</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 HTML Accessibility Repair</p>
+    </footer>
+  </body>
+</html>
